@@ -9,7 +9,7 @@
     ],
     design: [
       { title: "Clot 权益 — 数字商品商城演示站（Cloudzyro 静态部署）", cover: "os/cases/design-02-case.jpg", url: "https://clot-mall.cloudzyro.app" },
-      { title: "Clot 个人主页 — Java 后端 / 全栈开发 / DevOps", cover: "os/cases/design-05-k.jpg", url: "https://clot.cloudzyro.app" }
+      { title: "Clot 个人主页 — Java 后端 / 全栈开发 / DevOps", cover: "os/cases/design-05-k.jpg", url: "https://clotup.tech" }
     ]
   };
 })();
