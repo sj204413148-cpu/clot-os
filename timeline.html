@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>项目时间线 · Clot OS</title><style>:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.85;background:#f5f5f7;color:#1d1d1f}
+@media (prefers-color-scheme:dark){body{background:#161617;color:#f5f5f7}}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 6px}
+h2{font-size:20px;margin:34px 0 8px}
+.meta{color:#86868b;font-size:14px;margin-bottom:20px}
+img{max-width:100%;border-radius:12px;display:block;margin:18px auto}
+a{color:#06c;text-decoration:none}
+@media (prefers-color-scheme:dark){a{color:#2997ff}}
+.back{display:inline-block;margin-bottom:10px;font-size:14px}
+ul{padding-left:22px}
+li{margin:4px 0}
+blockquote{border-left:3px solid #06c;margin:16px 0;padding:4px 14px;color:#6e6e73}
+.tl{position:relative;margin:26px 0 0;padding-left:22px;border-left:2px solid #d2d2d7}
+.tl div{margin:0 0 22px;position:relative}
+.tl div::before{content:"";position:absolute;left:-28px;top:8px;width:10px;height:10px;border-radius:50%;background:#06c}
+.tl b.date{color:#06c}
+.row{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid #d2d2d7;border-radius:10px;margin:10px 0;background:rgba(127,127,127,.06)}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6a817;flex:none}
+.dot.ok{background:#30d158}.dot.bad{background:#ff453a}
+.row .u{color:#86868b;font-size:13px;margin-left:auto}</style></head>
+<body><main>
+<a class="back" href="https://clot.cloudzyro.app">← 回 Clot OS 主页</a>
+<h1>项目时间线</h1>
+<div class="meta">从第一个项目到现在——想法落地的顺序。</div>
+<div class="tl">
+<div><b class="date">2025.07</b>　<strong>CareerLoom · 职航</strong>立项开发：Spring Boot + Vue 3 的大学生智能求职平台（岗位、学生画像、五因子匹配、投递跟踪），持续迭代至今。<br><a href="https://careerloom.app">careerloom.app</a></div>
+<div><b class="date">2026.11</b>　<strong>考了么</strong>刷题站上线：内置题库 + 自建题库导入清洗，多账号隔离、错题本与间隔复习，数据库每日备份。<br><a href="https://kaogong.clotup.tech">kaogong.clotup.tech</a></div>
+<div><b class="date">2026.12.07</b>　<strong>研习台 · AI 学习教练</strong>上线：FastAPI + React + PostgreSQL，自有资料向量化、RAG 语义检索、苏格拉底追问与 FSRS 记忆卡。<br><a href="https://coach.careerloom.app">coach.careerloom.app</a></div>
+<div><b class="date">2026.12.07</b>　<strong>学籍翻译笔记 · 在线版</strong>上线：学籍字段转英文 PDF / 双语对照，无状态不存数据，与研习台同机部署。<br><a href="https://coach.careerloom.app/record/">coach.careerloom.app/record</a></div>
+<div><b class="date">2026.12.07–08</b>　<strong>开源工具三件套</strong>相继发布：题库导入清洗工具链 question-bank-toolkit、JD/简历匹配器 jd-resume-matcher、SMTP→API 邮件桥 mailbridge；同批还有学籍翻译笔记网页版开源。<br><a href="https://github.com/sj204413148-cpu">github.com/sj204413148-cpu</a></div>
+<div><b class="date">2026.12.08</b>　GitHub 与 GitLab 个人主页完善（bio + 项目介绍页）；<strong>Clot OS</strong> 个人主页持续迭代：新增开源工具专区、文章存档、项目时间线与站点状态。<br><a href="https://gitlab.com/sj204413148-cpu">gitlab.com/sj204413148-cpu</a></div>
+</div>
+</main></body></html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>站点运行状态 · Clot OS</title><style>:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.85;background:#f5f5f7;color:#1d1d1f}
+@media (prefers-color-scheme:dark){body{background:#161617;color:#f5f5f7}}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 6px}
+h2{font-size:20px;margin:34px 0 8px}
+.meta{color:#86868b;font-size:14px;margin-bottom:20px}
+img{max-width:100%;border-radius:12px;display:block;margin:18px auto}
+a{color:#06c;text-decoration:none}
+@media (prefers-color-scheme:dark){a{color:#2997ff}}
+.back{display:inline-block;margin-bottom:10px;font-size:14px}
+ul{padding-left:22px}
+li{margin:4px 0}
+blockquote{border-left:3px solid #06c;margin:16px 0;padding:4px 14px;color:#6e6e73}
+.tl{position:relative;margin:26px 0 0;padding-left:22px;border-left:2px solid #d2d2d7}
+.tl div{margin:0 0 22px;position:relative}
+.tl div::before{content:"";position:absolute;left:-28px;top:8px;width:10px;height:10px;border-radius:50%;background:#06c}
+.tl b.date{color:#06c}
+.row{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid #d2d2d7;border-radius:10px;margin:10px 0;background:rgba(127,127,127,.06)}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6a817;flex:none}
+.dot.ok{background:#30d158}.dot.bad{background:#ff453a}
+.row .u{color:#86868b;font-size:13px;margin-left:auto}</style></head>
+<body><main>
+<a class="back" href="https://clot.cloudzyro.app">← 回 Clot OS 主页</a>
+<h1>站点运行状态</h1>
+<div class="meta">打开本页时由你的浏览器实时探测各站点是否可达；部署快照：2026-12-08 22:55（北京时间）全部在线。</div>
+<div id="list">
+<div class="row"><span class="dot"></span><span>CareerLoom · 职航</span><span class="u">careerloom.app</span></div>
+<div class="row"><span class="dot"></span><span>考了么 · 刷题站</span><span class="u">kaogong.clotup.tech</span></div>
+<div class="row"><span class="dot"></span><span>研习台 · AI 学习教练</span><span class="u">coach.careerloom.app</span></div>
+<div class="row"><span class="dot"></span><span>学籍翻译笔记 · 在线版</span><span class="u">coach.careerloom.app/record</span></div>
+<div class="row"><span class="dot"></span><span>Clot 权益 · 商城演示站</span><span class="u">clot-mall.cloudzyro.app</span></div>
+<div class="row"><span class="dot"></span><span>Clot OS · 本页所在站</span><span class="u">clot.cloudzyro.app</span></div>
+</div>
+<p style="color:#86868b;font-size:13px">绿点 = 当前可达；红点 = 暂时无法到达（可能是网络波动，刷新可重试）。</p>
+<script>
+var urls=["https://careerloom.app","https://kaogong.clotup.tech","https://coach.careerloom.app","https://coach.careerloom.app/record/","https://clot-mall.cloudzyro.app","https://clot.cloudzyro.app"];
+var dots=document.querySelectorAll(".dot");
+urls.forEach(function(u,i){
+  var done=false;
+  var t=setTimeout(function(){if(!done){dots[i].className="dot bad";}},12000);
+  fetch(u,{mode:"no-cors",cache:"no-store"}).then(function(){done=true;clearTimeout(t);dots[i].className="dot ok";}).catch(function(){done=true;clearTimeout(t);dots[i].className="dot bad";});
+});
+</script>
+</main></body></html>
