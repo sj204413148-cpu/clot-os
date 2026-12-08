@@ -5,6 +5,7 @@
       { title: "CareerLoom · 职航（大学生智能求职平台）", url: "https://careerloom.app", cover: "os/covers/a04.jpg", embed: "", platform: "网站" },
       { title: "考了么 · 刷题站（文职/考研/公基）", url: "https://kaogong.clotup.tech", cover: "os/covers/a05.jpg", embed: "", platform: "网站" },
       { title: "研习台 · AI 学习教练（RAG 知识库 + 苏格拉底追问）", url: "https://coach.careerloom.app", cover: "os/covers/a12.jpg", embed: "", platform: "网站" },
+      { title: "学籍翻译笔记 · 在线版（英文 PDF + 双语对照）", url: "https://coach.careerloom.app/record/", cover: "os/covers/a14.jpg", embed: "", platform: "网站" },
       { title: "Clot 权益 · 数字商品商城（演示站）", url: "https://clot-mall.cloudzyro.app", cover: "os/covers/a06.jpg", embed: "", platform: "网站" },
       { title: "Clot 个人主页（旧版）", url: "https://clot.cloudzyro.app", cover: "os/covers/a07.jpg", embed: "", platform: "网站" },
       { title: "GitHub · sj204413148-cpu", url: "https://github.com/sj204413148-cpu", cover: "os/covers/a09.jpg", embed: "", platform: "GitHub" }
@@ -23,6 +24,7 @@
       { title: "【项目】CareerLoom · 职航 — 大学生智能求职平台", url: "https://careerloom.app", source: "careerloom.app" },
       { title: "【刷题】考了么 — 文职 / 考研 / 公基刷题站", url: "https://kaogong.clotup.tech", source: "kaogong.clotup.tech" },
       { title: "【学习】研习台 — AI 学习教练（自部署）", url: "https://coach.careerloom.app", source: "coach.careerloom.app" },
+      { title: "【工具】学籍翻译笔记 — 在线版（离线词库优先、无状态不存数据）", url: "https://coach.careerloom.app/record/", source: "coach.careerloom.app/record" },
       { title: "【商城】Clot 权益 — 数字商品商城演示站", url: "https://clot-mall.cloudzyro.app", source: "clot-mall.cloudzyro.app" },
       { title: "【主页】Clot 个人主页 — Java 后端 / 全栈 / DevOps", url: "https://clot.cloudzyro.app", source: "clot.cloudzyro.app" },
       { title: "【代码】GitHub — sj204413148-cpu", url: "https://github.com/sj204413148-cpu", source: "github.com" }
