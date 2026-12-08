@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>简历模板 · 技术蓝</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#e7edf7; font-family:"Noto Sans SC",sans-serif; color:#17233b; padding:28px 12px 48px; }
+  .page { width:210mm; min-height:297mm; margin:0 auto; background:#fff; box-shadow:0 8px 32px rgba(20,50,110,.18); overflow:hidden; }
+  .head { background:linear-gradient(120deg,#1f5fd0,#2f7cf6 55%,#7a4ff0); color:#fff; padding:26px 18mm 20px; }
+  .head h1 { font-size:28px; font-weight:900; letter-spacing:2px; }
+  .head .intent { margin-top:4px; font-size:14px; opacity:.92; }
+  .head .contact { margin-top:12px; font-size:12.5px; opacity:.9; display:flex; flex-wrap:wrap; gap:6px 18px; }
+  .body { padding:8px 18mm 20mm; }
+  section { margin-top:20px; }
+  h2 { font-size:15.5px; font-weight:900; color:#1f5fd0; display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+  h2::after { content:""; flex:1; height:2px; background:linear-gradient(90deg,#2f7cf6,#e3ecfd); border-radius:2px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; }
+  .row b { font-size:14.5px; }
+  .row .t { font-size:12.5px; color:#5a6b8c; white-space:nowrap; }
+  .sub { font-size:13px; color:#3c4c6b; margin:2px 0 6px; }
+  ul { list-style:none; }
+  li { font-size:13px; line-height:1.8; color:#26334d; padding-left:14px; position:relative; }
+  li::before { content:""; position:absolute; left:0; top:11px; width:6px; height:6px; border-radius:2px; background:#2f7cf6; }
+  .tags { display:flex; flex-wrap:wrap; gap:8px; }
+  .tags span { font-size:12.5px; padding:4px 12px; border-radius:999px; background:#eaf2fe; color:#1f5fd0; border:1px solid #cfe1fd; }
+  .note { margin-top:26px; text-align:center; font-size:11px; color:#93a3bd; }
+  .print-btn { position:fixed; right:22px; bottom:22px; border:0; cursor:pointer; padding:12px 22px; border-radius:999px; background:linear-gradient(120deg,#1f5fd0,#7a4ff0); color:#fff; font-size:14px; box-shadow:0 6px 20px rgba(31,95,208,.35); }
+  @page { size:A4; margin:0; }
+  @media print { body { background:#fff; padding:0; } .page { box-shadow:none; } .print-btn { display:none; } .head { -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <h1>陈小航</h1>
+    <p class="intent">Java 后端开发工程师 · 2027 届本科</p>
+    <p class="contact"><span>电话 138-XXXX-XXXX</span><span>邮箱 yourname@example.com</span><span>GitHub github.com/yourname</span><span>现居 贵阳 · 全国可投</span></p>
+  </div>
+  <div class="body">
+    <section>
+      <h2>专业技能</h2>
+      <div class="tags">
+        <span>Java 17</span><span>Spring Boot</span><span>Spring MVC</span><span>MyBatis</span><span>MySQL</span><span>Redis</span><span>Vue 3</span><span>TypeScript</span><span>Docker</span><span>GitLab CI/CD</span><span>Linux</span><span>JUnit</span>
+      </div>
+      <ul style="margin-top:10px">
+        <li>能独立完成从接口设计、业务开发、单元测试到容器化部署上线的完整链路</li>
+        <li>了解 TF-IDF 文本向量与余弦相似度匹配，有推荐排序类功能落地经验</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>项目经历</h2>
+      <div class="row"><b>大学生求职信息平台（个人独立开发）</b><span class="t">2025.07 – 至今</span></div>
+      <p class="sub">岗位聚合 · 画像匹配 · 投递跟踪，已上线：careerloom-style 示例项目</p>
+      <ul>
+        <li>后端：Spring Boot 分层架构，统一鉴权、权限隔离与全局异常处理</li>
+        <li>数据：多平台岗位采集、清洗去重，官方域名白名单打可信标识</li>
+        <li>匹配：TF-IDF 岗位画像 + 五因子加权排序，Top-N 推荐附理由与能力缺口</li>
+        <li>工程化：Docker Compose 三容器编排，CI 自动部署、部署前备份、失败自动回滚</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>教育背景</h2>
+      <div class="row"><b>××大学 · 计算机科学与技术（本科）</b><span class="t">2023.09 – 2027.07</span></div>
+      <p class="sub">主修课程：数据结构、操作系统、计算机网络、数据库系统、Java 程序设计、算法设计与分析</p>
+    </section>
+
+    <section>
+      <h2>实践经历</h2>
+      <div class="row"><b>××科技有限公司 · 软件开发实习生（示例）</b><span class="t">2025.07 – 2025.09</span></div>
+      <ul>
+        <li>参与内部系统接口开发与前后端联调，编写单元测试，协助整理部署文档</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>自我评价</h2>
+      <ul><li>具备从需求拆解、业务开发到部署验证的独立项目实践；重视问题复现、边界验证与技术文档，能够持续定位问题并改进实现。</li></ul>
+    </section>
+
+    <p class="note">示例模板 · 文中姓名、学校与数据均为占位示例，使用前请替换为本人真实信息</p>
+  </div>
+</div>
+<button class="print-btn" onclick="window.print()">打印 / 保存 PDF</button>
+<script src="edit.js"></script>
+</body>
+</html>

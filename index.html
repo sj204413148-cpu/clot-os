@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Clot OS · Clot 的个人主页</title>
+<link rel="icon" type="image/png" href="os/avatars/dashi-favicon.png?v=clot1" />
+<script>
+  (function () {
+    var mobile = /iPhone|iPod|Android.*Mobile/i.test(navigator.userAgent) || window.matchMedia('(max-width: 740px)').matches;
+    location.replace(mobile ? 'mobile.html' : 'desktop.html');
+  })();
+</script>
+</head>
+<body>
+<p><a href="desktop.html">进入 Clot OS</a></p>
+</body>
+</html>

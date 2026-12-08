@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>简历模板 · 经典简约</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#e9ebef; font-family:"Noto Serif SC","Songti SC",serif; color:#1c1c1e; padding:28px 12px 48px; }
+  .page { width:210mm; min-height:297mm; margin:0 auto; background:#fff; padding:20mm 18mm; box-shadow:0 8px 32px rgba(20,30,60,.16); }
+  h1 { font-size:27px; letter-spacing:4px; text-align:center; font-weight:900; }
+  .intent { text-align:center; margin-top:6px; font-size:14px; color:#444; letter-spacing:2px; }
+  .contact { text-align:center; margin-top:10px; font-size:12.5px; color:#555; font-family:"Noto Sans SC",sans-serif; }
+  .contact span { margin:0 8px; }
+  section { margin-top:20px; }
+  h2 { font-size:16px; font-weight:900; letter-spacing:3px; border-bottom:2px solid #1c1c1e; padding-bottom:5px; margin-bottom:10px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; }
+  .row b { font-size:14.5px; }
+  .row .t { font-size:12.5px; color:#555; font-family:"Noto Sans SC",sans-serif; white-space:nowrap; }
+  .sub { font-size:13px; color:#333; margin:2px 0 6px; }
+  ul { list-style:none; }
+  li { font-size:13px; line-height:1.75; color:#2b2b2e; padding-left:14px; position:relative; font-family:"Noto Sans SC",sans-serif; }
+  li::before { content:"·"; position:absolute; left:2px; font-weight:900; }
+  .skills li { line-height:1.9; }
+  .note { margin-top:26px; text-align:center; font-size:11px; color:#999; font-family:"Noto Sans SC",sans-serif; }
+  .print-btn { position:fixed; right:22px; bottom:22px; border:0; cursor:pointer; padding:12px 22px; border-radius:999px; background:#1c1c1e; color:#fff; font-size:14px; font-family:"Noto Sans SC",sans-serif; box-shadow:0 6px 20px rgba(0,0,0,.25); }
+  @page { size:A4; margin:0; }
+  @media print { body { background:#fff; padding:0; } .page { box-shadow:none; } .print-btn { display:none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>陈小航</h1>
+  <p class="intent">求职意向：Java 后端开发工程师</p>
+  <p class="contact"><span>电话 138-XXXX-XXXX</span>·<span>邮箱 yourname@example.com</span>·<span>GitHub github.com/yourname</span>·<span>现居 贵阳</span></p>
+
+  <section>
+    <h2>教育背景</h2>
+    <div class="row"><b>××大学 · 计算机科学与技术（本科）</b><span class="t">2023.09 – 2027.07</span></div>
+    <p class="sub">主修课程：数据结构、操作系统、计算机网络、数据库系统、Java 程序设计、软件工程</p>
+    <ul><li>GPA 3.2 / 4.0（示例数据，请替换为本人成绩）</li></ul>
+  </section>
+
+  <section>
+    <h2>专业技能</h2>
+    <ul class="skills">
+      <li>熟悉 Java 17 与 Spring Boot / Spring MVC，能独立完成 REST 接口开发与分层架构设计</li>
+      <li>熟悉 MySQL 与 MyBatis，了解索引优化与事务；了解 Redis 缓存常见用法</li>
+      <li>熟悉 Vue 3 + TypeScript 前端开发，能完成前后端联调</li>
+      <li>熟悉 Git、Maven、Docker 与 Linux 常用命令，了解 CI/CD 基本流程</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>项目经历</h2>
+    <div class="row"><b>大学生求职信息平台（个人独立开发）</b><span class="t">2025.07 – 至今</span></div>
+    <p class="sub">面向大学生的岗位聚合与智能匹配平台，已上线运行</p>
+    <ul>
+      <li>负责后端整体架构：Spring Boot 分层开发、统一鉴权与权限隔离、接口文档与异常规范</li>
+      <li>实现岗位数据采集与清洗去重流程，建立官方来源白名单与可信标识机制</li>
+      <li>基于 TF-IDF 与余弦相似度实现岗位—画像匹配排序，输出可解释的推荐理由</li>
+      <li>使用 Docker Compose 编排服务，配合 CI 自动部署与失败回滚，完成上线运维</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>实践经历</h2>
+    <div class="row"><b>××科技有限公司 · 软件开发实习生（示例）</b><span class="t">2025.07 – 2025.09</span></div>
+    <ul>
+      <li>参与内部管理系统接口开发与联调，编写单元测试并修复缺陷若干</li>
+      <li>协助整理接口文档与部署说明，参与代码评审</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>自我评价</h2>
+    <ul><li>具备从需求拆解、业务开发到部署验证的独立项目实践；重视问题复现与边界验证，能够持续定位问题并改进实现。</li></ul>
+  </section>
+
+  <p class="note">示例模板 · 文中姓名、学校与数据均为占位示例，使用前请替换为本人真实信息</p>
+</div>
+<button class="print-btn" onclick="window.print()">打印 / 保存 PDF</button>
+<script src="edit.js"></script>
+</body>
+</html>

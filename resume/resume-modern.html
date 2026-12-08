@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>简历模板 · 现代双栏</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#ececf1; font-family:"Noto Sans SC",sans-serif; color:#23232a; padding:28px 12px 48px; }
+  .page { width:210mm; min-height:297mm; margin:0 auto; background:#fff; box-shadow:0 8px 32px rgba(30,20,70,.16); display:flex; }
+  .side { width:62mm; background:#22223a; color:#e8e8f2; padding:16mm 9mm; flex:none; }
+  .side .avatar { width:30mm; height:30mm; border-radius:50%; background:linear-gradient(135deg,#2f7cf6,#7a4ff0); display:flex; align-items:center; justify-content:center; font-size:34px; font-weight:900; color:#fff; margin-bottom:8mm; }
+  .side h3 { font-size:13px; letter-spacing:3px; color:#9db8ff; border-bottom:1px solid #3d3d5c; padding-bottom:5px; margin:8mm 0 4mm; }
+  .side p, .side li { font-size:12.5px; line-height:1.9; color:#d5d5e6; }
+  .side ul { list-style:none; }
+  .side .bar { height:5px; border-radius:3px; background:#3d3d5c; margin:2px 0 8px; overflow:hidden; }
+  .side .bar i { display:block; height:100%; background:linear-gradient(90deg,#2f7cf6,#7a4ff0); border-radius:3px; }
+  .main { flex:1; padding:16mm 14mm 16mm 12mm; }
+  .main h1 { font-size:28px; font-weight:900; letter-spacing:2px; }
+  .main .intent { color:#4a4ae0; font-size:14.5px; margin-top:4px; font-weight:700; }
+  .main section { margin-top:9mm; }
+  .main h2 { font-size:16px; font-weight:900; letter-spacing:2px; margin-bottom:4mm; display:flex; align-items:center; gap:8px; }
+  .main h2::before { content:""; width:9px; height:9px; border-radius:3px; background:linear-gradient(135deg,#2f7cf6,#7a4ff0); }
+  .row { display:flex; justify-content:space-between; align-items:baseline; }
+  .row b { font-size:14.5px; }
+  .row .t { font-size:12px; color:#77778c; white-space:nowrap; }
+  .sub { font-size:13px; color:#4c4c5e; margin:2px 0 6px; }
+  ul.body-list { list-style:none; }
+  ul.body-list li { font-size:13px; line-height:1.8; color:#33333f; padding-left:13px; position:relative; }
+  ul.body-list li::before { content:"▸"; position:absolute; left:0; color:#4a4ae0; }
+  .note { margin-top:10mm; font-size:11px; color:#a0a0b4; }
+  .print-btn { position:fixed; right:22px; bottom:22px; border:0; cursor:pointer; padding:12px 22px; border-radius:999px; background:#22223a; color:#fff; font-size:14px; box-shadow:0 6px 20px rgba(0,0,0,.25); }
+  @page { size:A4; margin:0; }
+  @media print { body { background:#fff; padding:0; } .page { box-shadow:none; } .print-btn { display:none; } .side, .main h2::before, .side .avatar, .side .bar i { -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="side">
+    <div class="avatar">陈</div>
+    <h3>联系方式</h3>
+    <p>电话 138-XXXX-XXXX<br>邮箱 yourname@example.com<br>GitHub github.com/yourname<br>现居 贵阳</p>
+    <h3>专业技能</h3>
+    <p>Java / Spring Boot</p><div class="bar"><i style="width:88%"></i></div>
+    <p>MySQL / Redis</p><div class="bar"><i style="width:76%"></i></div>
+    <p>Vue 3 / TypeScript</p><div class="bar"><i style="width:72%"></i></div>
+    <p>Docker / Linux / CI/CD</p><div class="bar"><i style="width:80%"></i></div>
+    <h3>教育背景</h3>
+    <p>××大学<br>计算机科学与技术 本科<br>2023.09 – 2027.07</p>
+    <h3>主修课程</h3>
+    <ul><li>数据结构 · 操作系统</li><li>计算机网络 · 数据库系统</li><li>Java 程序设计 · 软件工程</li></ul>
+  </aside>
+  <div class="main">
+    <h1>陈小航</h1>
+    <p class="intent">Java 后端开发工程师 · 2027 届</p>
+
+    <section>
+      <h2>项目经历</h2>
+      <div class="row"><b>大学生求职信息平台（个人独立开发）</b><span class="t">2025.07 – 至今</span></div>
+      <p class="sub">岗位聚合与智能匹配平台，已上线运行</p>
+      <ul class="body-list">
+        <li>Spring Boot 分层架构开发，统一鉴权与权限隔离、全局异常规范</li>
+        <li>多平台岗位采集清洗去重，官方来源白名单与可信标识机制</li>
+        <li>TF-IDF + 余弦相似度匹配排序，输出可解释推荐与能力缺口</li>
+        <li>Docker Compose 编排 + CI 自动部署，部署前备份、失败自动回滚</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>实践经历</h2>
+      <div class="row"><b>××科技有限公司 · 软件开发实习生（示例）</b><span class="t">2025.07 – 2025.09</span></div>
+      <ul class="body-list">
+        <li>参与内部管理系统接口开发与联调，编写单元测试并修复缺陷</li>
+        <li>协助整理接口文档与部署说明，参与代码评审</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>技能概述</h2>
+      <ul class="body-list">
+        <li>熟悉 Java 17 与 Spring 生态，能独立完成 REST 接口与分层架构设计</li>
+        <li>熟悉 MySQL 索引与事务基础，了解 Redis 缓存常见用法</li>
+        <li>熟悉 Git / Maven / Docker / Linux，了解 GitLab CI/CD 流水线</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>自我评价</h2>
+      <ul class="body-list"><li>具备从需求拆解、业务开发到部署验证的独立项目实践；重视问题复现、边界验证与技术文档，能够持续定位问题并改进实现。</li></ul>
+    </section>
+
+    <p class="note">示例模板 · 文中姓名、学校与数据均为占位示例，使用前请替换为本人真实信息</p>
+  </div>
+</div>
+<button class="print-btn" onclick="window.print()">打印 / 保存 PDF</button>
+<script src="edit.js"></script>
+</body>
+</html>

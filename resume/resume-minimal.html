@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>简历模板 · 极简一页</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#f0f0ee; font-family:"Noto Sans SC",sans-serif; color:#26262a; padding:28px 12px 48px; }
+  .page { width:210mm; min-height:297mm; margin:0 auto; background:#fff; padding:22mm 20mm; box-shadow:0 8px 32px rgba(0,0,0,.10); }
+  h1 { font-size:26px; font-weight:700; letter-spacing:1px; }
+  .intent { font-size:13.5px; color:#6a6a72; margin-top:4px; }
+  .contact { margin-top:14px; font-size:12px; color:#8a8a93; display:flex; flex-wrap:wrap; gap:4px 16px; }
+  section { margin-top:30px; }
+  h2 { font-size:12px; font-weight:700; letter-spacing:4px; color:#a3a3ab; margin-bottom:12px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; }
+  .row b { font-size:14px; font-weight:700; }
+  .row .t { font-size:12px; color:#a3a3ab; white-space:nowrap; }
+  .sub { font-size:12.5px; color:#55555e; margin:2px 0 6px; }
+  ul { list-style:none; }
+  li { font-size:12.8px; line-height:1.85; color:#3a3a41; }
+  .note { margin-top:36px; font-size:11px; color:#bcbcc4; }
+  .print-btn { position:fixed; right:22px; bottom:22px; border:0; cursor:pointer; padding:12px 22px; border-radius:999px; background:#26262a; color:#fff; font-size:14px; box-shadow:0 6px 20px rgba(0,0,0,.2); }
+  @page { size:A4; margin:0; }
+  @media print { body { background:#fff; padding:0; } .page { box-shadow:none; } .print-btn { display:none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>陈小航</h1>
+  <p class="intent">Java 后端开发工程师</p>
+  <p class="contact"><span>138-XXXX-XXXX</span><span>yourname@example.com</span><span>github.com/yourname</span><span>贵阳</span></p>
+
+  <section>
+    <h2>教育</h2>
+    <div class="row"><b>××大学 — 计算机科学与技术，本科</b><span class="t">2023 – 2027</span></div>
+    <p class="sub">主修：数据结构 / 操作系统 / 计算机网络 / 数据库系统 / Java 程序设计</p>
+  </section>
+
+  <section>
+    <h2>技能</h2>
+    <ul>
+      <li>Java 17 · Spring Boot · Spring MVC · MyBatis · MySQL · Redis</li>
+      <li>Vue 3 · TypeScript · Vite</li>
+      <li>Docker · Git · Maven · Linux · GitLab CI/CD · JUnit</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>项目</h2>
+    <div class="row"><b>大学生求职信息平台 — 个人独立开发</b><span class="t">2025.07 – 至今</span></div>
+    <ul>
+      <li>Spring Boot 分层架构，统一鉴权、权限隔离与全局异常规范</li>
+      <li>多平台岗位采集清洗，官方来源白名单与可信标识</li>
+      <li>TF-IDF + 余弦相似度实现岗位匹配排序与可解释推荐</li>
+      <li>Docker Compose 编排，CI 自动部署与失败回滚</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>实践</h2>
+    <div class="row"><b>××科技有限公司 — 软件开发实习生（示例）</b><span class="t">2025.07 – 2025.09</span></div>
+    <ul><li>内部系统接口开发与联调，单元测试与缺陷修复，接口文档整理</li></ul>
+  </section>
+
+  <section>
+    <h2>自述</h2>
+    <ul><li>具备从需求拆解、业务开发到部署验证的独立项目实践；重视问题复现、边界验证与技术文档。</li></ul>
+  </section>
+
+  <p class="note">示例模板 · 文中姓名、学校与数据均为占位示例，使用前请替换为本人真实信息</p>
+</div>
+<button class="print-btn" onclick="window.print()">打印 / 保存 PDF</button>
+<script src="edit.js"></script>
+</body>
+</html>
